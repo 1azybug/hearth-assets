@@ -1,0 +1,57 @@
+{
+  "id": "mx1951-whale-memes",
+  "title": "肥鱼名场面",
+  "license": "图源作者 @MX1951 标注 CC0；DeepSeek 娘原型上善无形（CC BY-NC-SA 4.0）、女仆二设 ZipZipPipe（需署名、不可商用）",
+  "source": "https://xn--pssy23gqgbz2d718b.com/（lmy414/ai-girl-stickers Issue #7）",
+  "stickers": [
+    {
+      "id": "token-cookie",
+      "label": "吃 Token 饼",
+      "character": "鲸鱼娘",
+      "file": "token-cookie.webp",
+      "png": "token-cookie.png"
+    },
+    {
+      "id": "deepsleep",
+      "label": "DeepSleep",
+      "character": "鲸鱼娘",
+      "file": "deepsleep.webp",
+      "png": "deepsleep.png"
+    },
+    {
+      "id": "happy-jump",
+      "label": "干劲满满",
+      "character": "鲸鱼娘",
+      "file": "happy-jump.webp",
+      "png": "happy-jump.png"
+    },
+    {
+      "id": "what-to-eat",
+      "label": "吃什么",
+      "character": "鲸鱼娘",
+      "file": "what-to-eat.webp",
+      "png": "what-to-eat.png"
+    },
+    {
+      "id": "deep-think",
+      "label": "阴隐的可能",
+      "character": "鲸鱼娘",
+      "file": "deep-think.webp",
+      "png": "deep-think.png"
+    },
+    {
+      "id": "delegate-qwen",
+      "label": "外包干活",
+      "character": "鲸鱼娘",
+      "file": "delegate-qwen.webp",
+      "png": "delegate-qwen.png"
+    },
+    {
+      "id": "open-source",
+      "label": "我是 OpenAI",
+      "character": "鲸鱼娘",
+      "file": "open-source.webp",
+      "png": "open-source.png"
+    }
+  ]
+}

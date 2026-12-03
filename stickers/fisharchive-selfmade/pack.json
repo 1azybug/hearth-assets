@@ -1,0 +1,71 @@
+{
+  "id": "fisharchive-selfmade",
+  "title": "档案馆 · 职场鱼龙",
+  "license": "CC BY-NC-SA 4.0（需署名、不可商用）；作者 EDMOK（蓝色大肥鱼档案馆）；角色原案 ZipZipPipe、上善无形",
+  "source": "https://fisharchive.cc/gallery（EDMOK/blue-fish-archive selfMade）",
+  "stickers": [
+    {
+      "id": "gpt-work-vibe",
+      "label": "今日班味",
+      "character": "Codex 娘",
+      "file": "gpt-work-vibe.webp",
+      "png": "gpt-work-vibe.png"
+    },
+    {
+      "id": "gpt-commute",
+      "label": "职场皮肤",
+      "character": "Codex 娘",
+      "file": "gpt-commute.webp",
+      "png": "gpt-commute.png"
+    },
+    {
+      "id": "gpt-want-token",
+      "label": "馋 token",
+      "character": "Codex 娘",
+      "file": "gpt-want-token.webp",
+      "png": "gpt-want-token.png"
+    },
+    {
+      "id": "gpt-witness",
+      "label": "已读乱回",
+      "character": "Codex 娘",
+      "file": "gpt-witness.webp",
+      "png": "gpt-witness.png"
+    },
+    {
+      "id": "ds-slacking",
+      "label": "摸鱼中",
+      "character": "鲸鱼娘",
+      "file": "ds-slacking.webp",
+      "png": "ds-slacking.png"
+    },
+    {
+      "id": "ds-checkin",
+      "label": "举手报到",
+      "character": "鲸鱼娘",
+      "file": "ds-checkin.webp",
+      "png": "ds-checkin.png"
+    },
+    {
+      "id": "ds-grin",
+      "label": "卖萌满算力",
+      "character": "鲸鱼娘",
+      "file": "ds-grin.webp",
+      "png": "ds-grin.png"
+    },
+    {
+      "id": "ds-pout",
+      "label": "已读不想回",
+      "character": "鲸鱼娘",
+      "file": "ds-pout.webp",
+      "png": "ds-pout.png"
+    },
+    {
+      "id": "ds-cpu-alert",
+      "label": "CPU 报警",
+      "character": "鲸鱼娘",
+      "file": "ds-cpu-alert.webp",
+      "png": "ds-cpu-alert.png"
+    }
+  ]
+}

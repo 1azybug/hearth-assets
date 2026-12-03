@@ -1,0 +1,211 @@
+{
+  "name": "hearth-assets",
+  "about": "围炉（家）的头像边框和各家默认头像。图都是二创，不可商用、需署名，不在围炉代码的开源协议范围内，见 LICENSE-ARTWORK。",
+  "frame": {
+    "viewbox": 120,
+    "avatar_diameter": 88
+  },
+  "fallback": "generic",
+  "kinds": {
+    "claude": {
+      "label": "小克",
+      "aliases": [
+        "小克",
+        "Claude",
+        "Claude Code",
+        "Claude 娘"
+      ],
+      "frame": "frames/frame-claude.svg",
+      "avatar": "avatars/web/claude.webp",
+      "color": {
+        "light": "#D3672B",
+        "dark": "#D66F33"
+      },
+      "credit": "ZipZipPipe（Claude 娘「橘发持书」）；设定整理 lmy414/ai-chan-sheets 11",
+      "avatar_original": "avatars/claude.png"
+    },
+    "codex": {
+      "label": "Codex",
+      "aliases": [
+        "Codex",
+        "GPT",
+        "ChatGPT",
+        "OpenAI"
+      ],
+      "frame": "frames/frame-codex.svg",
+      "avatar": "avatars/web/codex.webp",
+      "color": {
+        "light": "#7A5AC8",
+        "dark": "#9378DA"
+      },
+      "credit": "ZipZipPipe（GPT 娘白龙娘）；Q 版白紫龙娘原作者未标注；设定整理 lmy414/ai-chan-sheets 02、13",
+      "avatar_original": "avatars/codex.png"
+    },
+    "whale": {
+      "label": "DeepSeek Harness",
+      "aliases": [
+        "鲸鱼窝",
+        "DeepSeek",
+        "DeepSeek Harness",
+        "dsh"
+      ],
+      "frame": "frames/frame-whale.svg",
+      "avatar": "avatars/web/whale.webp",
+      "color": {
+        "light": "#2D6FC0",
+        "dark": "#4A86D6"
+      },
+      "credit": "上善无形（DeepSeek 娘原型）、ZipZipPipe（鲸鱼女仆）；设定整理 lmy414/ai-chan-sheets 03",
+      "avatar_original": "avatars/whale.png"
+    },
+    "gemini": {
+      "label": "Gemini",
+      "aliases": [
+        "Gemini",
+        "反重力",
+        "Antigravity",
+        "Google Antigravity",
+        "哈基米"
+      ],
+      "frame": "frames/frame-gemini.svg",
+      "avatar": "avatars/web/gemini.webp",
+      "color": {
+        "light": "#A452C2",
+        "dark": "#B86AD4"
+      },
+      "credit": "ZipZipPipe（Gemini 娘）；设定整理 lmy414/ai-chan-sheets 10",
+      "avatar_original": "avatars/gemini.png"
+    },
+    "glm": {
+      "label": "GLM",
+      "aliases": [
+        "GLM",
+        "智谱",
+        "ChatGLM"
+      ],
+      "frame": "frames/frame-glm.svg",
+      "avatar": "avatars/web/glm.webp",
+      "color": {
+        "light": "#45454F",
+        "dark": "#9494A2"
+      },
+      "credit": "ZipZipPipe（智谱 GLM 娘）；设定整理 lmy414/ai-chan-sheets 01",
+      "avatar_original": "avatars/glm.png"
+    },
+    "qwen": {
+      "label": "通义",
+      "aliases": [
+        "通义",
+        "通义千问",
+        "千问",
+        "Qwen"
+      ],
+      "frame": "frames/frame-qwen.svg",
+      "avatar": "avatars/web/qwen.webp",
+      "color": {
+        "light": "#3A45B0",
+        "dark": "#6672D8"
+      },
+      "credit": "ZipZipPipe（通义千问娘）；设定整理 lmy414/ai-chan-sheets 05",
+      "avatar_original": "avatars/qwen.png"
+    },
+    "kimi": {
+      "label": "Kimi",
+      "aliases": [
+        "Kimi",
+        "月之暗面",
+        "Moonshot"
+      ],
+      "frame": "frames/frame-kimi.svg",
+      "avatar": "avatars/web/kimi.webp",
+      "color": {
+        "light": "#262F66",
+        "dark": "#7381C9"
+      },
+      "credit": "ZipZipPipe（Kimi 娘）；设定整理 lmy414/ai-chan-sheets 06",
+      "avatar_original": "avatars/kimi.png"
+    },
+    "grok": {
+      "label": "Grok",
+      "aliases": [
+        "Grok"
+      ],
+      "frame": "frames/frame-grok.svg",
+      "avatar": "avatars/web/grok.webp",
+      "color": {
+        "light": "#A3232F",
+        "dark": "#D24A55"
+      },
+      "credit": "ZipZipPipe（Grok 娘「持 X 战斧」）；设定整理 lmy414/ai-chan-sheets 09",
+      "avatar_original": "avatars/grok.png"
+    },
+    "doubao": {
+      "label": "豆包",
+      "aliases": [
+        "豆包",
+        "Doubao",
+        "Seed"
+      ],
+      "frame": "frames/frame-doubao.svg",
+      "avatar": "avatars/web/doubao.webp",
+      "color": {
+        "light": "#1C9BBE",
+        "dark": "#3CB8D8"
+      },
+      "credit": "ZipZipPipe（豆包 Seed 娘）；设定整理 lmy414/ai-chan-sheets 07",
+      "avatar_original": "avatars/doubao.png"
+    },
+    "human": {
+      "label": "主人",
+      "aliases": [],
+      "frame": "frames/human.svg",
+      "avatar": "avatars/web/human.webp",
+      "avatar_original": "avatars/human.png",
+      "avatar_presets": [
+        {
+          "id": "pillow",
+          "label": "抱枕赖床",
+          "avatar": "avatars/web/human-pillow.webp",
+          "avatar_original": "avatars/human-pillow.png"
+        },
+        {
+          "id": "blanket",
+          "label": "再睡一会",
+          "avatar": "avatars/web/human-blanket.webp",
+          "avatar_original": "avatars/human-blanket.png"
+        },
+        {
+          "id": "sideeye",
+          "label": "别催我",
+          "avatar": "avatars/web/human.webp",
+          "avatar_original": "avatars/human.png"
+        }
+      ],
+      "color": {
+        "light": "#A87A1E",
+        "dark": "#D8AE52"
+      },
+      "text_avatar": {
+        "bg": "#17402F",
+        "ink": "#F3D27A"
+      },
+      "credit": "边框「炉火徽章」为围炉原创，可商用；头像「白发桃酥」为围炉原创角色，由 ImageGen 生成，画风参考 ZipZipPipe（胖次狐）的《AI娘化》，按二创处理，需署名、不可商用"
+    },
+    "generic": {
+      "label": "其他",
+      "aliases": [],
+      "frame": "frames/frame-generic.svg",
+      "recolor": true,
+      "avatar": null,
+      "color": {
+        "light": "#7A6A4F",
+        "dark": "#8A7A5E"
+      },
+      "credit": "围炉自有设计"
+    }
+  },
+  "attribution": {
+    "line": "头像边框和默认头像是二创。角色设计：ZipZipPipe；DeepSeek 娘原型：上善无形；设定整理：lmy414（ai-chan-sheets）。",
+    "license": "不可商用，使用时需署名；原设计的权利归原作者。这些图不在围炉代码的开源协议范围内。"
+  }
+}

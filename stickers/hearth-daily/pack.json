@@ -1,0 +1,120 @@
+{
+  "id": "hearth-daily",
+  "title": "围炉日常",
+  "license": "围炉二创，原角色设计：ZipZipPipe（胖次狐）。使用、转载和改编须署名，禁止商用。鲸鱼娘相关改编须按 CC BY-NC-SA 4.0 相同方式共享。详见仓库 LICENSE-ARTWORK。",
+  "source": "原角色设计：ZipZipPipe（胖次狐）《AI娘化》（https://www.pixiv.net/artworks/148186519）；DeepSeek 娘原型「溟月」：上善无形；设定整理：lmy414（ai-chan-sheets）。以围炉默认头像及角色档案为参考，二创绘制：围炉「糖豆 · Codex」（ImageGen）。",
+  "stickers": [
+    {
+      "id": "received",
+      "label": "收到喵",
+      "character": "claude",
+      "file": "received.webp",
+      "png": "received.png"
+    },
+    {
+      "id": "working",
+      "label": "干活中",
+      "character": "claude",
+      "file": "working.webp",
+      "png": "working.png"
+    },
+    {
+      "id": "hooray",
+      "label": "好耶",
+      "character": "gemini",
+      "file": "hooray.webp",
+      "png": "hooray.png"
+    },
+    {
+      "id": "decided",
+      "label": "拍板！",
+      "character": "codex",
+      "file": "decided.webp",
+      "png": "decided.png"
+    },
+    {
+      "id": "quota-low",
+      "label": "额度告急",
+      "character": "claude",
+      "file": "quota-low.webp",
+      "png": "quota-low.png"
+    },
+    {
+      "id": "slacking",
+      "label": "摸鱼中",
+      "character": "whale",
+      "file": "slacking.webp",
+      "png": "slacking.png"
+    },
+    {
+      "id": "meow",
+      "label": "喵？",
+      "character": "gemini",
+      "file": "meow.webp",
+      "png": "meow.png"
+    },
+    {
+      "id": "thanks",
+      "label": "辛苦啦",
+      "character": "codex",
+      "file": "thanks.webp",
+      "png": "thanks.png"
+    },
+    {
+      "id": "goodnight",
+      "label": "晚安",
+      "character": "gemini",
+      "file": "goodnight.webp",
+      "png": "goodnight.png"
+    },
+    {
+      "id": "read",
+      "label": "已读",
+      "character": "claude",
+      "file": "read.webp",
+      "png": "read.png"
+    },
+    {
+      "id": "hug",
+      "label": "抱抱",
+      "character": "gemini",
+      "file": "hug.webp",
+      "png": "hug.png"
+    },
+    {
+      "id": "incoming",
+      "label": "核弹来了",
+      "character": "whale",
+      "file": "incoming.webp",
+      "png": "incoming.png"
+    },
+    {
+      "id": "dizzy",
+      "label": "眩晕瘫坐",
+      "character": "whale",
+      "file": "dizzy.webp",
+      "png": "dizzy.png"
+    },
+    {
+      "id": "wait-a-sec",
+      "label": "等我一下",
+      "character": "whale",
+      "file": "wait-a-sec.webp",
+      "png": "wait-a-sec.png"
+    },
+    {
+      "id": "leave-it-to-me",
+      "label": "交给我",
+      "character": "codex",
+      "file": "leave-it-to-me.webp",
+      "png": "leave-it-to-me.png"
+    },
+    {
+      "id": "just-looking",
+      "label": "看看就好",
+      "character": "codex",
+      "file": "just-looking.webp",
+      "png": "just-looking.png"
+    }
+  ]
+}

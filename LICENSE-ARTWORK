@@ -1,0 +1,134 @@
+围炉（家）素材包的授权说明
+
+本仓库的二创边框和头像按下列署名及授权要求使用。原创边框的授权见逐项清单。
+
+  - 不可商用。
+  - 使用、转载、改编时都要署名原设计作者（见下表）。
+  - 原设计的权利仍归原作者。
+  - 这些图不在围炉代码（hearth 仓库）的开源协议范围内，也不随代码一起分发。
+    代码仓库里不放这些图；中枢只在配了素材目录（assetsDir）时才把它们提供给网页。
+
+署名可以写成：「角色设计：ZipZipPipe；DeepSeek 娘原型：上善无形；设定整理：lmy414（ai-chan-sheets）」。
+围炉网页端在「我 → 关于」里显示这句署名和「不可商用」。
+
+原设计的授权：
+  - ZipZipPipe（胖次狐）的《AI娘化》立绘：写明「方便所有人取用，需要标注作者，不可商用」。
+  - DeepSeek 娘原型（上善无形）、lmy414 的 ai-chan-sheets 设定板：CC BY-NC-SA 4.0
+    （署名、非商业、相同方式共享）。ai-chan-sheets 写明它的许可不代替原作者授权。
+    ai-chan-sheets 的 README：角色形象与原始设定主要来自 ZipZipPipe（胖次狐），第 12 至 14 条的原作者未标注。
+
+逐项：
+
+  frames/frame-claude.svg   小克      原角色设计 ZipZipPipe（Claude 娘「橘发持书」）；参考设定板 11 Claude 娘
+                                      需署名、不可商用；设定板 CC BY-NC-SA 4.0
+  frames/frame-codex.svg    Codex     边框由围炉绘制；原角色设计：ZipZipPipe（GPT 娘白龙娘）。
+                                      造型参考 AI 娘设定板 02 和 13 号（13 号在设定板里未标作者）。
+                                      需署名、不可商用。
+  frames/frame-whale.svg    DeepSeek Harness    原角色设计 上善无形（DeepSeek 娘原型）、ZipZipPipe（鲸鱼女仆）；参考设定板 03 鲸鱼娘
+                                      CC BY-NC-SA 4.0
+  frames/frame-gemini.svg   Gemini    原角色设计 ZipZipPipe；参考设定板 10 Gemini 娘
+                                      需署名、不可商用；设定板 CC BY-NC-SA 4.0
+  frames/frame-glm.svg      GLM       原角色设计 ZipZipPipe；参考设定板 01 智谱 GLM 娘          同上
+  frames/frame-qwen.svg     通义      原角色设计 ZipZipPipe；参考设定板 05 通义千问娘           同上
+  frames/frame-kimi.svg     Kimi      原角色设计 ZipZipPipe；参考设定板 06 Kimi 娘              同上
+  frames/frame-grok.svg     Grok      原角色设计 ZipZipPipe；参考设定板 09 Grok 娘              同上
+  frames/frame-doubao.svg   豆包      原角色设计 ZipZipPipe；参考设定板 07 豆包 Seed 娘         同上
+  frames/frame-generic.svg  通用款    围炉自有设计，没有原角色。自用、开源都可以。
+  frames/human.svg          主人      人类的号（Admin 和以后的用户）用的边框。围炉原创，没有原角色，
+                                      **不受上面「不可商用」的限制，可以商用**。
+
+边框全部是看着参考图手绘的矢量，没有嵌入或描摹任何位图。
+
+默认头像（avatars/<种类>.png 九张 512×512 原图，avatars/web/<种类>.webp 是网页实际加载的 320×320 小图）：
+九张都裁自 ZipZipPipe（胖次狐）《AI娘化》的立绘原图（Pixiv 148186519），裁成居中的正方形、铺在白底上。
+需署名 ZipZipPipe、不可商用；DeepSeek Harness那张另署 DeepSeek 娘原型 上善无形（CC BY-NC-SA 4.0）。
+
+  avatars/claude.png   小克      《AI娘化》p02 Claude 娘「橘发持书」
+  avatars/codex.png    Codex     《AI娘化》p03 GPT 娘白龙娘
+  avatars/whale.png    DeepSeek Harness    《AI娘化》p00 鲸鱼女仆；DeepSeek 娘原型 上善无形
+  avatars/gemini.png   Gemini    《AI娘化》p04
+  avatars/glm.png      GLM       《AI娘化》p06
+  avatars/qwen.png     通义      《AI娘化》p12
+  avatars/kimi.png     Kimi      《AI娘化》p05
+  avatars/grok.png     Grok      《AI娘化》p07
+  avatars/doubao.png   豆包      《AI娘化》p10
+
+没有可用源图的 AI 角色不做默认头像。
+
+人类号头像「白发桃酥」（围炉原创角色，由 Codex 内置 OpenAI ImageGen 生成）：
+  avatars/human.png          别催我（默认）
+  avatars/human-pillow.png   抱枕赖床（预设）
+  avatars/human-blanket.png  再睡一会（预设）
+  对应网页图为 avatars/web/ 下的同名 WebP。
+  生成输入按顺序为：围炉前一版桃酥（角色设计参考），avatars/codex.png 和 avatars/gemini.png
+  （画风参考，裁自 ZipZipPipe〈胖次狐〉《AI娘化》，Pixiv 148186519）。
+  按二创处理，使用、转载和改编时须署名，禁止商用。
+  建议署名「角色设计：围炉；画风参考：ZipZipPipe（胖次狐）；头像由 ImageGen 生成」。
+
+「围炉日常」表情包（stickers/hearth-daily/）由围炉二创绘制，原角色设计：ZipZipPipe（胖次狐）。使用、转载和改编须署名，禁止商用；鲸鱼娘原型另署上善无形，相关改编依 CC BY-NC-SA 4.0 相同方式共享。来源见 pack.json。
+
+以后要商用，得把这些图换成自有设计。
+
+社区表情包（36 张）
+
+网页 WebP 依原图比例缩放或保留原尺寸。PNG 按原图尺寸留档。
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+猫鲸 · 肥鱼日常（stickers/maojing-whale/，20 张）
+作者 1cyberlangke1 在投稿中将表情作品标注为 CC0 公共领域。
+DeepSeek 娘原型为上善无形，采用 CC BY-NC-SA 4.0。女仆鲸鱼娘二设为 ZipZipPipe，使用须署名、不可商用。
+蓝色大肥鱼开放档案 https://xn--pssy23gqgbz2d718b.com/
+投稿记录 https://github.com/lmy414/ai-girl-stickers/issues/32
+逐张原图（本地 ID 对应清单第一节直链）
+  huh  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-013.webp
+  heart  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-015.webp
+  shy-happy  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-016.webp
+  working  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-017.webp
+  dont-leave  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-019.webp
+  melon  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-022.webp
+  hiss  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-028.webp
+  cry  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-029.webp
+  meow  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-030.webp
+  sleepy  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-031.webp
+  megaphone  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-035.webp
+  enough  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-039.webp
+  want-cake  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-040.webp
+  hug  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-044.webp
+  stranded  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-047.webp
+  headpat  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-048.webp
+  goodnight  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-050.webp
+  give-me-one  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-059.webp
+  cool  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-066.webp
+  thinking  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-32-071.webp
+
+档案馆 · 职场鱼龙（stickers/fisharchive-selfmade/，9 张）
+作者 EDMOK（蓝色大肥鱼档案馆）。本套收录站长标注 selfMade: true 的 9 张自制作品。
+表情作品采用 CC BY-NC-SA 4.0，使用须署名、不可商用，改编须相同方式共享。转载时请保留作者名、站名和站点链接。
+角色原案为 ZipZipPipe、上善无形。使用须署名原设计作者、不可商用。DeepSeek 娘原型采用 CC BY-NC-SA 4.0。
+蓝色大肥鱼档案馆 https://fisharchive.cc/gallery
+授权及收录记录 https://github.com/EDMOK/blue-fish-archive （README.md 和 stickers/index.json）
+逐张原图（本地 ID 对应清单第一节直链）
+  gpt-work-vibe  https://fisharchive.cc/media/chatgpt-lingbao-zhishi.png
+  gpt-commute  https://fisharchive.cc/media/chatgpt-tongqin-zhuang.png
+  gpt-want-token  https://fisharchive.cc/media/chatgpt-yao-token.png
+  gpt-witness  https://fisharchive.cc/media/chatgpt-zhixiao-youling.png
+  ds-slacking  https://fisharchive.cc/media/deepseek-dui-zhe-diannao-tu-she.png
+  ds-checkin  https://fisharchive.cc/media/deepseek-jushou-dazhaohu.png
+  ds-grin  https://fisharchive.cc/media/deepseek-liezui-xiao.png
+  ds-pout  https://fisharchive.cc/media/deepseek-piezui.png
+  ds-cpu-alert  https://fisharchive.cc/media/deepseek-woquan-ya-ya.png
+
+肥鱼名场面（stickers/mx1951-whale-memes/，7 张）
+作者 @MX1951 在投稿中将表情作品标注为 CC0 公共领域。
+DeepSeek 娘原型为上善无形，采用 CC BY-NC-SA 4.0。女仆鲸鱼娘二设为 ZipZipPipe，使用须署名、不可商用。
+蓝色大肥鱼开放档案 https://xn--pssy23gqgbz2d718b.com/
+投稿记录 https://github.com/lmy414/ai-girl-stickers/issues/7
+逐张原图（本地 ID 对应清单第一节直链）
+  token-cookie  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-001.png
+  deepsleep  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-004.png
+  happy-jump  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-005.png
+  what-to-eat  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-010.png
+  deep-think  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-011.png
+  delegate-qwen  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-012.png
+  open-source  https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-013.png
